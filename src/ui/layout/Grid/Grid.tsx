@@ -72,9 +72,9 @@ export function Grid({
     display: "grid",
     gridTemplateColumns: columns,
     gridTemplateRows: rows,
-    gap: gap ? `var(--sds-size-space-${gap})` : undefined,
-    columnGap: columnGap ? `var(--sds-size-space-${columnGap})` : undefined,
-    rowGap: rowGap ? `var(--sds-size-space-${rowGap})` : undefined,
+    gap: gap ? `var(--fcds-size-space-${gap})` : undefined,
+    columnGap: columnGap ? `var(--fcds-size-space-${columnGap})` : undefined,
+    rowGap: rowGap ? `var(--fcds-size-space-${rowGap})` : undefined,
     justifyItems,
     alignItems,
   };

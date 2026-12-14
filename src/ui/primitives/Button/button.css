@@ -1,7 +1,7 @@
 .button {
-  --border-radius: var(--sds-size-radius-200);
+  --border-radius: var(--fcds-size-radius-200);
   align-items: center;
-  box-shadow: inset 0 0 0 var(--sds-size-stroke-border)
+  box-shadow: inset 0 0 0 var(--fcds-size-stroke-border)
     var(--button-border-color);
   border-radius: var(--border-radius);
   background: var(--button-background-color);
@@ -9,7 +9,7 @@
   cursor: pointer;
   display: inline-flex;
   font: var(--button-font);
-  gap: var(--sds-size-space-200);
+  gap: var(--fcds-size-space-200);
   justify-content: center;
   line-height: 1;
   padding: var(--button-padding-y) var(--button-padding-x);
@@ -22,29 +22,29 @@
 }
 
 .button-size-small {
-  --button-font: var(--sds-font-body-small);
-  --button-padding-x: var(--sds-size-space-200);
-  --button-padding-y: var(--sds-size-space-200);
+  --button-font: var(--fcds-font-body-small);
+  --button-padding-x: var(--fcds-size-space-200);
+  --button-padding-y: var(--fcds-size-space-200);
 
   > .icon {
-    --icon-diameter: var(--sds-typography-scale-02);
+    --icon-diameter: var(--fcds-typography-scale-02);
   }
 }
 
 .button-size-medium {
-  --button-font: var(--sds-font-body-base);
+  --button-font: var(--fcds-font-body-base);
 
-  --button-padding-x: var(--sds-size-space-300);
-  --button-padding-y: var(--sds-size-space-300);
+  --button-padding-x: var(--fcds-size-space-300);
+  --button-padding-y: var(--fcds-size-space-300);
 
   > .icon {
-    --icon-diameter: var(--sds-typography-scale-03);
+    --icon-diameter: var(--fcds-typography-scale-03);
   }
 }
 
 .button[data-focus-visible] {
   outline: none;
-  --offset: calc(var(--sds-size-stroke-border) * 2);
+  --offset: calc(var(--fcds-size-stroke-border) * 2);
   &::before {
     content: "";
     border-radius: calc(var(--border-radius) + var(--offset));
@@ -59,51 +59,51 @@
 }
 
 .button-variant-primary {
-  --button-background-color: var(--sds-color-background-brand-default);
-  --button-border-color: var(--sds-color-border-brand-default);
-  --button-color: var(--sds-color-text-brand-on-brand);
+  --button-background-color: var(--fcds-color-background-brand-default);
+  --button-border-color: var(--fcds-color-border-brand-default);
+  --button-color: var(--fcds-color-text-brand-on-brand);
   &[data-hovered]:not([data-disabled]) {
-    --button-background-color: var(--sds-color-background-brand-hover);
-    --button-border-color: var(--sds-color-border-brand-default);
+    --button-background-color: var(--fcds-color-background-brand-hover);
+    --button-border-color: var(--fcds-color-border-brand-default);
   }
 }
 .button-variant-neutral {
-  --button-background-color: var(--sds-color-background-default-secondary);
-  --button-border-color: var(--sds-color-border-default-default);
-  --button-color: var(--sds-color-text-default-default);
+  --button-background-color: var(--fcds-color-background-default-secondary);
+  --button-border-color: var(--fcds-color-border-default-default);
+  --button-color: var(--fcds-color-text-default-default);
   &[data-hovered]:not([data-disabled]) {
     --button-background-color: var(
-      --sds-color-background-default-secondary-hover
+      --fcds-color-background-default-secondary-hover
     );
   }
 }
 .button-variant-subtle {
   --button-background-color: transparent;
   --button-border-color: transparent;
-  --button-color: var(--sds-color-text-brand-default);
+  --button-color: var(--fcds-color-text-brand-default);
   &[data-hovered]:not([data-disabled]) {
     --button-background-color: var(
-      --sds-color-background-default-default-hover
+      --fcds-color-background-default-default-hover
     );
   }
 }
 
 .button-variant-danger-primary {
-  --button-background-color: var(--sds-color-background-danger-default);
-  --button-border-color: var(--sds-color-border-danger-secondary);
-  --button-color: var(--sds-color-text-danger-on-danger);
+  --button-background-color: var(--fcds-color-background-danger-default);
+  --button-border-color: var(--fcds-color-border-danger-secondary);
+  --button-color: var(--fcds-color-text-danger-on-danger);
   &[data-hovered]:not([data-disabled]) {
-    --button-background-color: var(--sds-color-background-danger-hover);
-    --button-border-color: var(--sds-color-border-danger-default);
+    --button-background-color: var(--fcds-color-background-danger-hover);
+    --button-border-color: var(--fcds-color-border-danger-default);
   }
 }
 .button-variant-danger-subtle {
   --button-background-color: transparent;
   --button-border-color: transparent;
-  --button-color: var(--sds-color-text-danger-default);
+  --button-color: var(--fcds-color-text-danger-default);
   &[data-hovered]:not([data-disabled]) {
     --button-background-color: var(
-      --sds-color-background-danger-tertiary-hover
+      --fcds-color-background-danger-tertiary-hover
     );
   }
 }
@@ -111,15 +111,15 @@
 .button[data-disabled] {
   cursor: default;
   pointer-events: none;
-  --button-background-color: var(--sds-color-background-disabled-default);
-  --button-border-color: var(--sds-color-border-disabled-default);
-  --button-color: var(--sds-color-text-disabled-default);
+  --button-background-color: var(--fcds-color-background-disabled-default);
+  --button-border-color: var(--fcds-color-border-disabled-default);
+  --button-color: var(--fcds-color-text-disabled-default);
 }
 
 .button-group {
   align-items: center;
   display: flex;
-  gap: var(--sds-size-space-300);
+  gap: var(--fcds-size-space-300);
 
   &.button-group-align-start {
     justify-content: flex-start;

@@ -13,7 +13,7 @@ const CONVERT_TO_REM = true;
 // Extension namespace for the w3c token file
 const NAMESPACE = "com.figma.sds";
 // Prefix for CSS custom properties
-const TOKEN_PREFIX = "sds-";
+const TOKEN_PREFIX = "fcds-";
 
 // The data object. Each item in here represents a collection.
 // `[collection].definitions` will contain all the token data

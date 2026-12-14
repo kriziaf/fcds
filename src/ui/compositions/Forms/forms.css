@@ -1,13 +1,13 @@
 .form-box {
   align-items: flex-start;
-  background: var(--sds-color-bg-default-default);
-  border: var(--sds-size-stroke-border) solid
-    var(--sds-color-border-default-default);
-  border-radius: var(--sds-size-radius-200);
+  background: var(--fcds-color-bg-default-default);
+  border: var(--fcds-size-stroke-border) solid
+    var(--fcds-color-border-default-default);
+  border-radius: var(--fcds-size-radius-200);
   display: flex;
   flex-direction: column;
-  gap: var(--sds-size-space-600);
-  padding: var(--sds-size-space-600);
+  gap: var(--fcds-size-space-600);
+  padding: var(--fcds-size-space-600);
 
   > * {
     width: 100%;

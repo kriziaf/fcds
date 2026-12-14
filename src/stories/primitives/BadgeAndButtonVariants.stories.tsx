@@ -4,7 +4,7 @@ import { Button, ButtonDanger } from "primitives";
 
 // Tag/Badge Stories with Interactive Controls
 const tagMeta: Meta<typeof Tag> = {
-  title: "SDS Primitives/Tags",
+  title: "FCDS Primitives/Tags",
   component: Tag,
   parameters: { layout: "centered" },
 };
@@ -62,7 +62,7 @@ export const TagVariants: StoryObj<typeof Tag> = {
 
 // Button Stories with Interactive Controls
 const buttonMeta: Meta<typeof Button> = {
-  title: "SDS Primitives/Buttons",
+  title: "FCDS Primitives/Buttons",
   component: Button,
   parameters: { layout: "centered" },
 };
@@ -119,7 +119,7 @@ export const ButtonVariants: StoryObj<typeof Button> = {
 
 // ButtonDanger Stories with Interactive Controls
 const buttonDangerMeta: Meta<typeof ButtonDanger> = {
-  title: "SDS Primitives/Button Danger",
+  title: "FCDS Primitives/Button Danger",
   component: ButtonDanger,
   parameters: { layout: "centered" },
 };

@@ -6,7 +6,7 @@ export default create({
   fontBase: '"Inter", sans-serif',
   fontCode: '"Roboto Mono", monospace',
 
-  brandTitle: "Figma SDS",
+  brandTitle: "Figma FCDS",
   brandUrl: "https://figma.com",
   brandTarget: "_self",
 

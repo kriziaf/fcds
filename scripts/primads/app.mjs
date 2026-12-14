@@ -1,6 +1,6 @@
 // Generates src/theme.primads.css from the PrimaDS Globals tokens.
-// It overrides the stock SDS primitives in src/theme.css (import it after theme.css),
-// keeping the --sds-* names so existing components keep working.
+// It overrides the stock FCDS primitives in src/theme.css (import it after theme.css),
+// keeping the --fcds-* names so existing components keep working.
 // Usage: npm run script:primads
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
@@ -14,43 +14,43 @@ const val = (t) => t.$value ?? t.value;
 const rem = (px) => `${+(px / 16).toFixed(4)}rem`;
 const out = [];
 
-// PrimaDS steps 10..100 -> SDS steps 100..1000.
+// PrimaDS steps 10..100 -> FCDS steps 100..1000.
 const scale = (sds, group, name) => {
   for (let n = 10; n <= 100; n += 10) {
     const t = globals[group]?.[`${name}-${n}`];
     if (!t) throw new Error(`Missing token ${group}.${name}-${n}`);
-    out.push(`  --sds-color-${sds}-${n * 10}: ${val(t)};`);
+    out.push(`  --fcds-color-${sds}-${n * 10}: ${val(t)};`);
   }
 };
 
-// Scales that replace an existing SDS primitive scale.
+// Scales that replace an existing FCDS primitive scale.
 scale("brand", "brand", "purple");
 scale("red", "utility", "crimson");
 scale("yellow", "utility", "orange");
 scale("green", "utility", "teal");
-// New scales (no SDS equivalent).
+// New scales (no FCDS equivalent).
 scale("cobalt", "brand", "cobalt");
 scale("sky", "utility", "sky");
 
 // Neutrals: gray-10..90 -> 100..900, black -> gray-1000.
 for (let n = 10; n <= 90; n += 10) {
-  out.push(`  --sds-color-gray-${n * 10}: ${val(globals.neutral[`gray-${n}`])};`);
+  out.push(`  --fcds-color-gray-${n * 10}: ${val(globals.neutral[`gray-${n}`])};`);
 }
-out.push(`  --sds-color-gray-1000: ${val(globals.neutral.black)};`);
-out.push(`  --sds-color-white-1000: ${val(globals.neutral.white)};`);
-out.push(`  --sds-color-black-1000: ${val(globals.neutral.black)};`);
+out.push(`  --fcds-color-gray-1000: ${val(globals.neutral.black)};`);
+out.push(`  --fcds-color-white-1000: ${val(globals.neutral.white)};`);
+out.push(`  --fcds-color-black-1000: ${val(globals.neutral.black)};`);
 
-// Radius: px -> SDS name (4->100, 8->200, 16->400, 24->600, 900->full).
+// Radius: px -> FCDS name (4->100, 8->200, 16->400, 24->600, 900->full).
 const radiusName = (px) => (px >= 900 ? "full" : px === 0 ? "0" : String(px * 25));
 for (const t of Object.values(globals.radius.global)) {
   const px = val(t);
-  out.push(`  --sds-size-radius-${radiusName(px)}: ${px >= 900 ? "624.9375rem" : rem(px)};`);
+  out.push(`  --fcds-size-radius-${radiusName(px)}: ${px >= 900 ? "624.9375rem" : rem(px)};`);
 }
 
-// Spacing: px * 25 = SDS step (4->100, 8->200, 12->300, ... 120->3000).
+// Spacing: px * 25 = FCDS step (4->100, 8->200, 12->300, ... 120->3000).
 for (const t of Object.values(globals.spacing.global)) {
   const px = val(t);
-  out.push(`  --sds-size-space-${px * 25}: ${rem(px)};`);
+  out.push(`  --fcds-size-space-${px * 25}: ${rem(px)};`);
 }
 
 writeFileSync(

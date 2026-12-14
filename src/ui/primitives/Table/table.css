@@ -1,7 +1,7 @@
 .table {
   --table-cell-border-right-thickness: 0;
-  --table-cell-padding-x: var(--sds-size-space-200);
-  --table-cell-padding-y: var(--sds-size-space-400);
+  --table-cell-padding-x: var(--fcds-size-space-200);
+  --table-cell-padding-y: var(--fcds-size-space-400);
   border-collapse: collapse;
   border-spacing: 0;
   width: 100%;
@@ -13,15 +13,15 @@
 }
 
 .table-dense {
-  --table-cell-padding-x: var(--sds-size-space-200);
-  --table-cell-padding-y: var(--sds-size-space-200);
+  --table-cell-padding-x: var(--fcds-size-space-200);
+  --table-cell-padding-y: var(--fcds-size-space-200);
 }
 .table-grid {
-  --table-cell-border-right-thickness: var(--sds-size-stroke-border);
+  --table-cell-border-right-thickness: var(--fcds-size-stroke-border);
 }
 .table-striped {
   .table-row:nth-child(even) {
-    --table-row-background: var(--sds-color-background-default-secondary);
+    --table-row-background: var(--fcds-color-background-default-secondary);
   }
 }
 
@@ -31,15 +31,15 @@
 
 .table-row-interactive {
   &.table-row-interactive:hover {
-    --table-row-background: var(--sds-color-background-default-hover);
+    --table-row-background: var(--fcds-color-background-default-hover);
   }
 }
 
 .table-cell,
 .table-column {
   border-left-width: 0;
-  border-bottom: var(--sds-size-stroke-border) solid
-    var(--sds-color-border-default-default);
+  border-bottom: var(--fcds-size-stroke-border) solid
+    var(--fcds-color-border-default-default);
   padding: var(--table-cell-padding-y) var(--table-cell-padding-x);
   text-align: var(--cell-text-align);
 
@@ -57,14 +57,14 @@
 
   &:not(:last-child) {
     border-right: var(--table-cell-border-right-thickness) solid
-      var(--sds-color-border-default-default);
+      var(--fcds-color-border-default-default);
   }
 }
 
 .table-column {
-  color: var(--sds-color-text-default-secondary);
-  font: var(--sds-font-body-small);
-  font-weight: var(--sds-typography-weight-bold);
+  color: var(--fcds-color-text-default-secondary);
+  font: var(--fcds-font-body-small);
+  font-weight: var(--fcds-typography-weight-bold);
 }
 
 .table-column-inner {
@@ -86,7 +86,7 @@
 }
 
 .table-cell {
-  font: var(--sds-font-body-small);
+  font: var(--fcds-font-body-small);
   position: relative;
 }
 .table-cell-link {

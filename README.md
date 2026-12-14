@@ -1,12 +1,14 @@
-# Simple Design System (alpha)
+# FCDS (alpha)
 
 Using Figma's [Code Connect](https://github.com/figma/code-connect).
 
-Simple Design System (SDS) is a base design system that shows how Figma’s Variables, Styles, Components, and Code Connect can be used alongside a React codebase to form a complete picture of a responsive web design system.
+FCDS is forked from Figma's [Simple Design System](https://github.com/figma/sds) and themed with PrimaDS.
 
-SDS is not just another design system in Figma. There are still many gaps between design and development, and SDS provides some best practices for how to bridge them. SDS tries to remain honest about its implications in code, while also offering customizability in design beyond the simple theming layer that is typical of many code-first component libraries.
+FCDS is a base design system that shows how Figma’s Variables, Styles, Components, and Code Connect can be used alongside a React codebase to form a complete picture of a responsive web design system.
 
-Whether you’re looking to use SDS to start a new project, or are looking for examples of some common design systems best practices, you'll find tools inside this codebase and design file to steer you in the right direction.
+FCDS is not just another design system in Figma. There are still many gaps between design and development, and FCDS provides some best practices for how to bridge them. FCDS tries to remain honest about its implications in code, while also offering customizability in design beyond the simple theming layer that is typical of many code-first component libraries.
+
+Whether you’re looking to use FCDS to start a new project, or are looking for examples of some common design systems best practices, you'll find tools inside this codebase and design file to steer you in the right direction.
 
 ## Resources
 
@@ -32,7 +34,7 @@ Whether you’re looking to use SDS to start a new project, or are looking for e
 
 ### Code Connect
 
-SDS is fully backed by Figma's Code Connect. This includes examples for how to connect [primitives](./src/figma/primitives/), as well as [compositions](./src/figma/compositions/) of those primitives for your design system.
+FCDS is fully backed by Figma's Code Connect. This includes examples for how to connect [primitives](./src/figma/primitives/), as well as [compositions](./src/figma/compositions/) of those primitives for your design system.
 
 This repo utilizes `documentUrlSubstitutions` in [figma.config.json](./figma.config.json). This allows us to keep our docs Figma file-agnostic and colocates all the Figma file-specific information for easy url swapping. The document URL substitutions are also named in a way that helps you find the associated component without clicking a link. A key `<FIGMA_INPUTS_CHECKBOX_GROUP>` is broken down as `<FIGMA_[PAGE_NAME]_[COMPONENT_NAME]>`.
 
@@ -67,7 +69,7 @@ All components and styles are in [src/ui](./src/ui). Within that directory, code
 
 ### [src/ui/compositions](./src/ui/compositions/)
 
-Example arrangements of primitive components to demonstrate how you might use SDS to build a responsive website.
+Example arrangements of primitive components to demonstrate how you might use FCDS to build a responsive website.
 
 ### [src/ui/hooks](./src/ui/hooks/)
 
@@ -83,11 +85,11 @@ Placeholder images.
 
 ### [src/ui/layout](./src/ui/layout/)
 
-Layout components. Crucial to SDS layouts, but do not have analogous component in Figma.
+Layout components. Crucial to FCDS layouts, but do not have analogous component in Figma.
 
 ### [src/ui/primitives](./src/ui/primitives/)
 
-The main component library. SDS primitives can't be reduced further into sub components.
+The main component library. FCDS primitives can't be reduced further into sub components.
 
 ### [src/ui/providers](./src/ui/providers/)
 
